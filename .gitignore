@@ -1,0 +1,8 @@
+node_modules/
+dist/
+__pycache__/
+*.exe
+Remover_Data/
+*.zip
+.venv/
+.idea/
